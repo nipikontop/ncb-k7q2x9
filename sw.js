@@ -1,8 +1,6 @@
 // NCB Controller – Offline-Speicher (App startet auch ohne Internet)
-const CACHE = 'ncb-controller-2.1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
-  './fonts/orbitron-500.woff2', './fonts/orbitron-700.woff2', './fonts/orbitron-800.woff2',
-  './fonts/rajdhani-500.woff2', './fonts/rajdhani-600.woff2', './fonts/rajdhani-700.woff2'];
+const CACHE = 'ncb-controller-2.3';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './fonts/inter-var.woff2'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

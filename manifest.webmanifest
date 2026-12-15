@@ -1,14 +1,14 @@
 {
   "name": "NCB Controller",
   "short_name": "Controller",
-  "description": "Steuerung für den BLUETOOTH CONTROLLER: 2 Motoren, Effekte, Musik-Sync",
+  "description": "Steuerung für den BLUETOOTH CONTROLLER: 2 Motoren, Effekte, Musik-Sync, Lage und Temperatur",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#02060c",
-  "theme_color": "#02060c",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
       "src": "icon-192.png",
